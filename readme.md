@@ -75,11 +75,15 @@ http://localhost:3000
 External Resources
 Windows Subsystem for Linux
 https://learn.microsoft.com/windows/wsl/
+
 Visual Studio Code Dev Containers
 https://code.visualstudio.com/docs/devcontainers/containers
+
 Docker
 https://docs.docker.com/get-started/
+
 Node.js
 https://nodejs.org/en/docs
+
 Dev Container templates
 https://github.com/devcontainers/templates
